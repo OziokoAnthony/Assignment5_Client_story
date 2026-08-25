@@ -1,0 +1,15 @@
+{
+    "members": [
+        {
+            "name": "Anthony Ozio",
+            "house_number": "12",
+            "phone": "08012345678",
+            "payments": [
+                {
+                    "amount": 5000.0,
+                    "month": "August 2026"
+                }
+            ]
+        }
+    ]
+}
